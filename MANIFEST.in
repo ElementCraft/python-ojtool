@@ -1,0 +1,8 @@
+include README.md
+include LICENSE
+include REMEMBER.md
+include run_tests.py
+recursive-include samples *.py *.cpp
+recursive-include tests *.py
+global-exclude *.py[cod]
+global-exclude __pycache__

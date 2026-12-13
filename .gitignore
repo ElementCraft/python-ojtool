@@ -6,3 +6,10 @@
 test.py
 
 /old.git/**
+
+# 新样例生成的测试数据
+/samples/testdata/
+/build/
+/.venv/
+/.pytest_cache/
+.coverage
